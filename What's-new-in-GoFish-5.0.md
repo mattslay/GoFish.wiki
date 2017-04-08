@@ -1,5 +1,3 @@
-# What’s New in GoFish 5
-
 GoFish 4 introduced the blindingly fast GoFish Search Engine.In GoFish 5, the Search Engine is essentially unchanged, but a suite of improvements provide a range of new features: 
 
 * **Saved Search History** – You can now save the history of your searches, either automatically (for all searches) or selectively, and can restore the search parameters and results grid from these saved searches.  You can also selectively delete your saved searches or use the GF Janitor to automatically delete old ones.
